@@ -1,0 +1,19 @@
+{
+    "raw_rows": 340249,
+    "exact_duplicate_raw_rows": 1133,
+    "utc_timestamp_rows": 102224,
+    "test_rows": 917,
+    "delivered_rows_before_deduplication": 320442,
+    "delivered_duplicate_rows_removed": 3461,
+    "cleaned_delivered_orders": 316981,
+    "refund_rows_before_deduplication": 10128,
+    "refund_duplicate_rows_removed": 123,
+    "cleaned_refund_transactions": 10005,
+    "unmatched_refunds": 0,
+    "cities": [
+        "Bengaluru",
+        "Gurugram",
+        "Hyderabad",
+        "Mumbai"
+    ]
+}

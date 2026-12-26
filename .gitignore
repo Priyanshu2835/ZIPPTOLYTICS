@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.log
+.env*
+!.env.example
+.streamlit/secrets.toml
+data/raw/
+data/processed/zippto.db
+.DS_Store
+data/processed/clean_orders.csv
+data/processed/clean_refunds.csv
+Untitled.ipynb
