@@ -23,11 +23,14 @@ It is built around a critical business question:
 
 | Resource | Link |
 |---|---|
-| **Live Dashboard** | [Open ZIPPTOLYTICS Dashboard](ADD_YOUR_PUBLIC_APP_URL_HERE) |
+| **Live Dashboard** | [🌙 Launch ZIPPTOLYTICS](https://zipptolytics-night-owl.streamlit.app/) |
 | **GitHub Repository** | [Priyanshu2835/ZIPPTOLYTICS](https://github.com/Priyanshu2835/ZIPPTOLYTICS) |
-| **Technology** | Python, SQL, Streamlit |
+| **Executive Report** | [View Project Report](reports/ZIPPTOLYTICSReport.pdf) |
+| **Technology Stack** | Python, SQL, Streamlit, Pandas, Plotly |
 
-**Local application:** `http://localhost:8501`
+### 🚀 Explore the Live Application
+
+**[https://zipptolytics-night-owl.streamlit.app/](https://zipptolytics-night-owl.streamlit.app/)**
 
 ---
 
